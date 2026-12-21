@@ -1,0 +1,9 @@
+{
+  "app": "ShopmateDesktop",
+  "version": "2.0.0",
+  "releasedAt": "2026-12-21",
+  "fileName": "ShopmateDesktop_Client_Update_Setup.exe",
+  "downloadUrl": "https://github.com/ailasakib-stack/ShopmateDesktop-Releases/releases/latest/download/ShopmateDesktop_Client_Update_Setup.exe",
+  "sha256": "",
+  "notes": "Initial release with bilingual Help & Support (বাংলা/English), 4 Top Bar Button themes, SMKey v2 online activation, and GitHub Auto-Updater."
+}
